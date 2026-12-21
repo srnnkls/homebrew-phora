@@ -1,25 +1,25 @@
 class Phora < Formula
   desc "A git-based artifact package manager and multiplexer for content-addressed file distribution"
   homepage "https://github.com/srnnkls/phora"
-  version "0.7.0"
+  version "0.8.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/srnnkls/phora/releases/download/v0.7.0/phora-aarch64-apple-darwin.tar.xz"
-      sha256 "fb2601b3048d7ab1f2dde05a6f737e42ea563ddfd46d2926a3480eae24bf3b42"
+      url "https://github.com/srnnkls/phora/releases/download/v0.8.0/phora-aarch64-apple-darwin.tar.xz"
+      sha256 "881a41be2312e0cbe2c65fd27ef3b08a0e80fde84132e74d10936afb26c0fdd6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/srnnkls/phora/releases/download/v0.7.0/phora-x86_64-apple-darwin.tar.xz"
-      sha256 "f2241d84e6ae9f365df8e4d288826c428d5507b4b999c101e920c6abdd4a0c09"
+      url "https://github.com/srnnkls/phora/releases/download/v0.8.0/phora-x86_64-apple-darwin.tar.xz"
+      sha256 "3518c4c2b0c69f4704c0268473b66661df64eae25fbbd25d7cb8d3d373c391ab"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/srnnkls/phora/releases/download/v0.7.0/phora-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "3204196c24a286b62ef4a1471c1fab3fd1a27d425486e8feeea7880e4e2fb2fe"
+      url "https://github.com/srnnkls/phora/releases/download/v0.8.0/phora-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d4df85c011523f9c2fe1e1906df5626dc404c164713ecc6e693e2eb4a344a9f8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/srnnkls/phora/releases/download/v0.7.0/phora-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "5066a34e024b95849a5e07b260cdd17df3ad18f6a059de64e11f2e038c9a5bb0"
+      url "https://github.com/srnnkls/phora/releases/download/v0.8.0/phora-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7e023ac305da8169d0e49af3a40780c9299dad662e60731ce2a17afc938cb639"
     end
   end
   license "MIT"
